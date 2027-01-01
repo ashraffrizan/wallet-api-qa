@@ -1,0 +1,21 @@
+PS C:\PROJECT\QA-Portfolio-1-Day\wallet-api-qa> node --test regression.test.js
+✔ API-01 Opening balances (93.4964ms)
+✔ API-02 Transfer RM30 (9.2999ms)
+✔ API-03 Retry the same transfer (4.1528ms)
+✔ API-04 Reuse the ID for RM31 (3.9674ms)
+✔ API-05 Reject zero (5.0648ms)
+✔ API-06 Reject negative amount (3.5981ms)
+✔ API-07 One sen above available balance (5.1227ms)
+✔ API-08 Final balances and transfer count (2.8577ms)
+✔ SQL-01 • reconcile final data (1.1851ms)
+✔ SQL-02 • reconcile final data (0.3122ms)
+✔ SQL-03 • reconcile final data (0.1441ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 312.2791
+PS C:\PROJECT\QA-Portfolio-1-Day\wallet-api-qa>

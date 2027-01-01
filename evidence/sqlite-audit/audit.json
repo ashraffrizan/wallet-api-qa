@@ -1,0 +1,42 @@
+{
+  "database": "wallet-1798785204531-20780.sqlite",
+  "checkedAt": "2027-01-01T07:46:47.812Z",
+  "checks": [
+    {
+      "id": "SQL-01",
+      "expected": {
+        "wallets_found": 2,
+        "total_sen": 12000
+      },
+      "actual": {
+        "wallets_found": 2,
+        "total_sen": 12000
+      },
+      "pass": true
+    },
+    {
+      "id": "SQL-02",
+      "expected": {
+        "transfer_count": 1,
+        "matching_rows": 1
+      },
+      "actual": {
+        "transfer_count": 1,
+        "matching_rows": 1
+      },
+      "pass": true
+    },
+    {
+      "id": "SQL-03",
+      "expected": {
+        "sender_sen": 7000,
+        "recipient_sen": 5000
+      },
+      "actual": {
+        "sender_sen": 7000,
+        "recipient_sen": 5000
+      },
+      "pass": true
+    }
+  ]
+}

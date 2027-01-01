@@ -1,0 +1,16 @@
+runs/
+node_modules/
+.env*
+.DS_Store
+*.sqlite
+*.sqlite-*
+
+# Publish the synthetic audit and isolated test transcript. Keep raw captures local.
+/evidence/*
+!/evidence/sqlite-audit/
+!/evidence/node-regression/
+/evidence/sqlite-audit/*
+!/evidence/sqlite-audit/audit.json
+!/evidence/sqlite-audit/snapshot.sql
+/evidence/node-regression/*
+!/evidence/node-regression/terminal-output.txt

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "API-01",
+    "status": 200,
+    "body": {
+      "senderSen": 10000,
+      "recipientSen": 2000,
+      "transfers": 0
+    }
+  },
+  {
+    "id": "API-02",
+    "status": 201,
+    "body": {
+      "requestId": "PAY-001",
+      "amountSen": 3000,
+      "replayed": false
+    }
+  },
+  {
+    "id": "API-03",
+    "status": 200,
+    "body": {
+      "requestId": "PAY-001",
+      "amountSen": 3000,
+      "replayed": true
+    }
+  },
+  {
+    "id": "API-04",
+    "status": 409,
+    "body": {
+      "error": "ID_CONFLICT"
+    }
+  },
+  {
+    "id": "API-05",
+    "status": 400,
+    "body": {
+      "error": "INVALID_INPUT"
+    }
+  },
+  {
+    "id": "API-06",
+    "status": 400,
+    "body": {
+      "error": "INVALID_INPUT"
+    }
+  },
+  {
+    "id": "API-07",
+    "status": 422,
+    "body": {
+      "error": "INSUFFICIENT_FUNDS"
+    }
+  },
+  {
+    "id": "API-08",
+    "status": 200,
+    "body": {
+      "senderSen": 7000,
+      "recipientSen": 5000,
+      "transfers": 1
+    }
+  }
+]
