@@ -1,5 +1,7 @@
 # Wallet transfer QA · Can a retry cause a second debit?
 
+[![Wallet API and SQL](https://github.com/ashraffrizan/wallet-api-qa/actions/workflows/wallet.yml/badge.svg?branch=main&event=push)](https://github.com/ashraffrizan/wallet-api-qa/actions/workflows/wallet.yml)
+
 A customer sends **RM30** from wallet A to B and presses retry after a slow response. The same transfer ID should move money just once. This local practice service supports one transfer direction, synthetic balances and integer sen. No real accounts, integrations or payments are involved.
 
 ## Verified local results
@@ -18,7 +20,9 @@ The suite starts its own localhost server on a temporary port and uses a fresh i
 
 ## GitHub Actions
 
-Use `wallet-api-qa` as the root of its own repository. The [wallet workflow](.github/workflows/wallet.yml) runs on pushes, pull requests and manual dispatch. It uses Ubuntu with Node.js 24 and executes `node --test regression.test.js`. All 11 tests run against the isolated database. The persistent Postman database under `runs/` stays local. **GitHub-hosted run verification is pending.**
+Use `wallet-api-qa` as the root of its own repository. The [wallet workflow](.github/workflows/wallet.yml) runs on pushes, pull requests and manual dispatch. It uses Ubuntu with Node.js 24 and executes `node --test regression.test.js`. All 11 tests run against the isolated database. The persistent Postman database under `runs/` stays local.
+
+**Verified on GitHub Actions** · All eight API tests and three SQL checks passed. [Verified CI run](https://github.com/ashraffrizan/wallet-api-qa/actions/runs/53127186837)
 
 The repository includes the synthetic audit, SQL snapshot and Node transcript. Original Postman screenshots and generated database files stay in the local archive.
 
